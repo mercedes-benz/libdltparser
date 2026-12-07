@@ -267,7 +267,7 @@ namespace dltp
 
         // Verbose payload
         static constexpr const int64_t VB_TI_BYTES = 0x0000000000000004;
-        static constexpr const uint32_t VB_TI_COMP = 0x00007FF0;
+        static constexpr const uint32_t VB_TI_COMP = 0x000067F0;
         static constexpr const uint32_t VB_TI_TYLE = 0x0000000F;
         static constexpr const uint32_t VB_TI_BOOL = 0x00000010;
         static constexpr const uint32_t VB_TI_SINT = 0x00000020;
