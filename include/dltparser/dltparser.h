@@ -731,7 +731,6 @@ namespace dltp
 
         filesize = static_cast<uint64_t>(file_size.QuadPart);
 #else
-        // TODO: Test if compiles on linux
         fd = open(path.string().c_str(), O_RDONLY | O_DIRECT);
         if (fd < 0)
         {
