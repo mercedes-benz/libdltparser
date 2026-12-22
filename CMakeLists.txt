@@ -44,7 +44,7 @@ set(SRC_FILES
     include/dltparser/dltsettings.h
     include/dltparser/dltheader.h
     include/dltparser/dltpayload.h
-    include/dltparser/file_loader.h
+    include/dltparser/dltspsc.h
     include/ctre/ctre.hpp
     include/ctre/ctre-unicode.hpp
     include/ctre/unicode-db.hpp

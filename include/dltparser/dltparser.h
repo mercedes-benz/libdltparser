@@ -32,7 +32,7 @@
 #include "dltpayload.h"
 #include "utils.h"
 
-#include "../include/dltparser/file_loader.h"
+#include "../include/dltparser/dltspsc.h"
 
 #ifdef DEBUG
 #define DEBUG_MSG(str)                 \
